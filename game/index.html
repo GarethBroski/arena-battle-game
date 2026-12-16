@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voxel Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="crosshair">+</div>
+
+  <div id="hotbar">
+    <div class="slot selected" data-block="1">Grass</div>
+    <div class="slot" data-block="2">Dirt</div>
+    <div class="slot" data-block="3">Stone</div>
+    <div class="slot" data-block="4">Wood</div>
+    <div class="slot" data-block="5">Leaves</div>
+    <div class="slot" data-block="6">Water</div>
+  </div>
+
+  <div id="info">T: chat | /stuck /fly | 1-6: block | Click: break/place | U: menu | Shift: sprint</div>
+
+  <!-- Menu overlay -->
+  <div id="menu" class="hidden">
+    <div class="menu-content">
+      <h2>Menu</h2>
+      <button id="respawn-btn">Respawn</button>
+      <hr>
+      <h3>Keybinds</h3>
+      <div id="keybind-list"></div>
+      <button id="close-menu-btn">Close (U)</button>
+    </div>
+  </div>
+
+  <!-- Chat overlay -->
+  <div id="chat" class="hidden">
+    <div id="chat-messages"></div>
+    <input id="chat-input" type="text" placeholder="Type /stuck ..." autocomplete="off">
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/perlin.js"></script>
+  <script src="js/chunk.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/interaction.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

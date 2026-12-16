@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: monospace;
+}
+#crosshair {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 24px;
+  pointer-events: none;
+}
+#hotbar {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 4px;
+  background: rgba(0,0,0,0.6);
+  padding: 4px;
+  border-radius: 6px;
+}
+.slot {
+  width: 48px;
+  height: 48px;
+  background: rgba(255,255,255,0.1);
+  border: 2px solid #555;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  user-select: none;
+}
+.slot.selected {
+  border-color: white;
+  background: rgba(255,255,255,0.3);
+}
+#info {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: white;
+  background: rgba(0,0,0,0.6);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+#menu {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.75);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 100;
+}
+#menu.hidden { display: none; }
+.menu-content {
+  background: #222; color: white; padding: 30px; border-radius: 12px;
+  text-align: center; max-width: 400px; width: 90%;
+}
+.menu-content button {
+  margin: 10px; padding: 10px 20px; font-size: 16px; cursor: pointer;
+  background: #444; color: white; border: 1px solid #888; border-radius: 6px;
+}
+.menu-content button:hover { background: #666; }
+#keybind-list { text-align: left; margin: 10px 0; }
+.keybind-row {
+  display: flex; justify-content: space-between; align-items: center; margin: 5px 0;
+}
+.keybind-row span { width: 120px; }
+.keybind-row input {
+  width: 80px; text-align: center; background: #111; color: #0f0;
+  border: 1px solid #555; border-radius: 4px; padding: 4px; font-family: monospace;
+}
+#chat {
+  position: absolute; bottom: 60px; left: 50%; transform: translateX(-50%);
+  width: 400px; max-width: 90%; background: rgba(0,0,0,0.7);
+  border-radius: 6px; color: white; font-family: monospace; z-index: 200;
+}
+#chat.hidden { display: none; }
+#chat-messages {
+  max-height: 200px; overflow-y: auto; padding: 8px; font-size: 14px;
+}
+#chat-input {
+  width: 100%; box-sizing: border-box; padding: 8px;
+  background: rgba(0,0,0,0.8); border: none; border-top: 1px solid #555;
+  color: white; font-family: monospace; font-size: 14px; outline: none;
+}
